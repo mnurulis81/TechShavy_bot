@@ -1,0 +1,175 @@
+================================================================================
+                           TECHSHAVY LLC
+                   Capability & Recruitment Deck
+================================================================================
+           ENTERPRISE • GOVERNMENT • PUBLIC SECTOR TALENT SOLUTIONS
+              GSA 54151S | NJ SBE/MBE | GLOBAL DELIVERY
+                        www.techshavy.com
+================================================================================
+
+COMPANY OVERVIEW
+----------------
+TechShavy connects companies with skilled engineers, developers, and tech
+experts—quickly and accurately.
+
+- Founded: 2010
+- Headquarters: Hackensack, NJ
+- Offices: New York & India
+- Certifications: Certified SBE/MBE | SAM.gov Registered
+- Services: IT Staffing • Software Development • Cloud • Cyber • Data
+- Delivery Model: Onshore + Offshore Hybrid
+
+================================================================================
+
+FOUNDERS & LEADERSHIP
+---------------------
+Experienced Technologists & Global Recruitment Experts
+
+ZOBAYER HOSSAIN — Co-Founder
+He brings extensive experience in software development, data engineering, and
+cloud technologies, having led the design and delivery of scalable, secure, and
+high-impact digital solutions. His work spans multiple industries, including
+healthcare (workflow optimization and patient data systems), retail (inventory,
+POS, and customer engagement platforms), and finance (secure reporting,
+analytics, and transaction-focused applications). His breadth of expertise
+allows him to align technology with business needs while driving efficiency
+and innovation across diverse environments.
+
+MOHAMMAD N. ISLAM — Co-Founder
+He has a strong background in IT architecture and enterprise solutions, with
+extensive experience designing secure, scalable, and high-performance systems
+for complex business environments. In addition to his technical leadership, he
+works closely with offshore recruitment teams, supported by leaders who bring
+more than 20 years of experience managing and scaling hiring operations across
+India and Bangladesh. This combined technical and recruitment expertise enables
+the organization to deliver robust technology solutions while efficiently
+sourcing and developing top-tier global talent.
+
+================================================================================
+
+COMPLIANCE & CERTIFICATIONS
+----------------------------
+Fully Certified for Government & Enterprise Work
+
+- NJ SBE & MBE Certified: State-approved small and minority-owned business status.
+- GSA Schedule 54151S Awarded: Authorized to deliver IT services under a federal GSA contract.
+- SAM.gov Registered: Active federal vendor listed in SAM for government contracts.
+- Compliance: HIPAA, NIST, SOC 2, GDPR, ITIL — Meets top security, privacy, and IT service management standards.
+- UEI: H3UTANWWARU3 | CAGE: 0Q7C2 — Unique federal identification for vendor verification.
+
+================================================================================
+
+DIFFERENTIATORS — What Makes Us Different
+------------------------------------------
+- Premium 5-stage technical vetting: Multi-stage screening for top talent.
+- Global recruitment team (India & Bangladesh): Access to top recruiters and talent across India and Bangladesh.
+- High retention & quality delivery model: Stable, long-term talent delivery.
+- Onshore + Offshore 24/7 support: Continuous onshore + offshore coverage.
+- Strong compliance: HIPAA • SOC2 • NIST • GDPR
+- Deep expertise in Healthcare, Finance, Retail & Government: Strong hires across key sectors.
+
+================================================================================
+
+TECHNOLOGY EXPERTISE
+--------------------
+Comprehensive proficiency across modern cloud, data, security, DevOps,
+and full-stack engineering ecosystems.
+
+- Cloud: AWS, Azure, GCP, Cloud Migration
+- Data: Databricks, Snowflake, SQL, ADF, SSIS, Talend
+- Full Stack: .NET, Java, Python
+- DevOps: Terraform, Jenkins, GitHub Actions, Kubernetes
+- Security: HIPAA, SOC2, NIST, IAM
+
+================================================================================
+
+INSURANCE COVERAGE
+------------------
+Comprehensive protection across key business risks.
+
+- General Liability: $2M per occurrence / $4M aggregate
+- Cyber Liability: $3M — Coverage for data breaches, cyberattacks, and digital security incidents.
+- Workers' Compensation: Employee injury protection including medical costs and wage support.
+- Crime Policy: $3M — Protection against internal and external theft, fraud, and financial crime.
+- Umbrella: $3M — Additional coverage that extends limits beyond primary insurance policies.
+
+================================================================================
+
+CORE SERVICES — Empowering Your Technology Journey
+----------------------------------------------------
+1. IT Staffing (Contract, C2H, Direct Hire)
+2. Software Development & Modernization
+3. Cloud Migration & MLOps
+4. Executive Search & Workforce Solutions
+5. Data Engineering & Analytics (BI, DW, ETL)
+6. IT Consulting, PMO, Agile Delivery
+7. Cybersecurity & Risk Management
+
+================================================================================
+
+GOVERNMENT & PUBLIC SECTOR CLIENTS
+------------------------------------
+GSA Schedule Ready Delivery Model
+
+- Queens County MWBE Project
+- Moffitt Cancer Center
+- Orange County Police
+- NYC DOHMH
+
+================================================================================
+
+PRIME VENDORS & PARTNERS
+-------------------------
+Randstad, Beacon Hill, Mitchell Martin, Vaco, Robert Half,
+Labur Consulting, Delta Systems, In-Time Infotech, Apex Systems,
+UTC Associates, VOTO Consulting, Atlas, SHIFTCODE, Siri Info Solutions,
+and more...
+
+================================================================================
+
+OPERATIONAL STRENGTH
+---------------------
+- HQ: Hackensack, NJ | Offices: NY | Global: India & Bangladesh
+- PMO-driven delivery excellence
+- Tools: Jira, GitHub, Teams, Zoom, Jenkins
+- 24/7 Offshore development & recruitment operations
+
+================================================================================
+
+ENTERPRISE CLIENTS
+-------------------
+- Donnelly Financial
+- Parametric
+- Prospect Medical
+- Sonesta Hotels
+- Wells Fargo Bank
+- Signature Bank
+- Bank of Oklahoma
+- CVS Health / WellCare
+
+================================================================================
+
+ROLES DELIVERED
+----------------
+- Cloud MLOps Engineer
+- Project Manager / Scrum Master
+- Data Architect / Data Engineer
+- Full Stack Developer (.NET / Java)
+- Cybersecurity Analyst
+- QA Automation
+- BI & Analytics Engineers
+
+================================================================================
+
+CONTACT INFORMATION
+--------------------
+TechShavy LLC
+Hackensack, NJ | New York | India | Bangladesh
+
+Email: techshavy21@techshavy.com
+Phone: (201) 790 8334
+Website: www.techshavy.com
+
+Co-Founders: Mohammad N. Islam & Zobayer Hossain
+
+================================================================================

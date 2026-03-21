@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechShavy — Chat with Us</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="chat-container">
+        <!-- Header -->
+        <header class="chat-header">
+            <div class="header-left">
+                <div class="avatar bot-avatar-header">T</div>
+                <div class="header-info">
+                    <h1>TechShavy</h1>
+                    <span class="status-dot"></span>
+                    <span class="status-text">Online</span>
+                </div>
+            </div>
+            <div class="header-right">
+                <button id="clear-btn" title="Clear chat">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <polyline points="3 6 5 6 21 6"></polyline>
+                        <path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"></path>
+                    </svg>
+                </button>
+            </div>
+        </header>
+
+        <!-- Messages -->
+        <main class="chat-messages" id="chat-messages">
+            <div class="welcome-card">
+                <div class="welcome-icon">👋</div>
+                <h2>Welcome to TechShavy!</h2>
+                <p>I'm your virtual assistant. Ask me about our services, technology expertise, certifications, or anything else about TechShavy LLC.</p>
+            </div>
+
+            <div class="quick-actions">
+                <button class="quick-btn" data-msg="What services does TechShavy offer?">Our Services</button>
+                <button class="quick-btn" data-msg="What technologies does TechShavy specialize in?">Tech Expertise</button>
+                <button class="quick-btn" data-msg="Tell me about TechShavy's certifications and compliance.">Certifications</button>
+                <button class="quick-btn" data-msg="How can I contact TechShavy?">Contact Info</button>
+            </div>
+        </main>
+
+        <!-- Input -->
+        <footer class="chat-input-area">
+            <div class="input-wrapper">
+                <textarea id="user-input" placeholder="Type your message..." rows="1"></textarea>
+                <button id="send-btn" title="Send message">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="22" y1="2" x2="11" y2="13"></line>
+                        <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                    </svg>
+                </button>
+            </div>
+            <p class="disclaimer">Powered by TechShavy LLC &bull; Responses are AI-generated</p>
+        </footer>
+    </div>
+
+    <script src="/static/chat.js"></script>
+</body>
+</html>
